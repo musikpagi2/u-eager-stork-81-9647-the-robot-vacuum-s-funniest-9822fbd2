@@ -1,0 +1,1 @@
+{"description":"A robot vacuum's excuse for missing a spot — a peace treaty with the dirt.","license":"MIT","main":"main.ts","name":"robot-vacuum-funniest-excuse","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
