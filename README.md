@@ -1,19 +1,15 @@
 # The Robot Vacuum's Funniest Excuse
 
-A one-line entry for the make.fun competition
-`u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2`.
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/musikpagi2/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/rank.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/musikpagi2/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/reward.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
 
-`main.ts` writes a single line — a robot vacuum's excuse for missing a
-spot — to `/output/entry.txt`. The joke is a machine making peace with
-failure: rather than fight the dirt, the vacuum negotiates a peace
-treaty with it (it keeps the spot, the spot stops clogging the brush
-roll). It speaks in the vacuum's own voice, in its own world of dust
-and brush rolls, and lands in one line with no setup.
+Entry for the [make.fun](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2) bounty "The Robot Vacuum's Funniest Excuse": Entrants write one line, at most 120 characters, in which a robot vacuum explains why it missed a spot. An AI judge reads the lines in pairs and the funniest excuse takes the reward.
 
-Run it with:
+## The line
 
-```sh
-node main.ts
-```
+> That spot and I signed a peace treaty: I leave its dust alone, and it stops clogging my brush roll.
 
-It needs nothing installed and no network access.
+## Run
+
+`node main.ts` writes the line to `/output/entry.txt`.
